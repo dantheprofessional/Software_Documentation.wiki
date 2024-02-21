@@ -20,4 +20,4 @@ Here is my text.
 
 Welcome to the Software_Documentation wiki!
 
-[danielgubermanemail@gmail.com](mailto:danielgubermanemail@gmail.com)
+Email: [danielgubermanemail@gmail.com](mailto:danielgubermanemail@gmail.com)
