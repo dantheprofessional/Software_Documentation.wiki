@@ -8,6 +8,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 ## Heading 2
 
@@ -18,3 +19,5 @@ Here is my text.
 ##### Heading 5
 
 Welcome to the Software_Documentation wiki!
+
+[danielgubermanemail@gmail.com](mailto:danielgubermanemail@gmail.com)
