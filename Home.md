@@ -1,3 +1,10 @@
+
+
+# Table of Contents
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+3. [Long title](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text.
@@ -12,7 +19,7 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 #### Heading 4
 
