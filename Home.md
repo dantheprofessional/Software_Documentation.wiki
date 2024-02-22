@@ -17,12 +17,6 @@ Here is my text.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-<div align="left"> 
-	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
-		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
-	</a> 
-</div>
-
 ## Heading 2
 
 ### This is a long title for a place to link to!
@@ -34,3 +28,9 @@ Here is my text.
 Welcome to the Software_Documentation wiki!
 
 Email: [danielgubermanemail@gmail.com](mailto:danielgubermanemail@gmail.com)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
